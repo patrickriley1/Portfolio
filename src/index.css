@@ -1,0 +1,8 @@
+:root {
+  --color1: #0b0b0b;
+  --color2: #ffffff;
+  --color3: #4c00ff;
+
+  font-family: 'JetBrains Mono', monospace;
+  background-color: var(--color1);
+}
